@@ -1,0 +1,6 @@
+__pycache__/
+*.xls
+*.xlsx
+*.txt
+auto_processor.log
+Consolidated_All_Files.xlsx
